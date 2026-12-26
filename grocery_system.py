@@ -1,5 +1,5 @@
 
-# Online Grocery Ordering System - Version 2
+# Online Grocery Ordering System - Version 1
 
 products = {
     1: ["Rice", 2.000],

@@ -1,5 +1,5 @@
 
-# Online Grocery Ordering System
+# Online Grocery Ordering System - Version 2
 
 products = {
     1: ["Rice", 2.000],
@@ -18,13 +18,21 @@ for number, item in products.items():
     print(number, item[0], "-", item[1], "OMR")
 
 while True:
-    choice = int(input("\nEnter product number (0 to finish): "))
+    try:
+        choice = int(input("\nEnter product number (0 to finish): "))
+    except ValueError:
+        print("Please enter numbers only!")
+        continue
 
     if choice == 0:
         break
 
     elif choice in products:
-        quantity = int(input("Enter quantity: "))
+        try:
+            quantity = int(input("Enter quantity: "))
+        except ValueError:
+            print("Please enter numbers only!")
+            continue
 
         if quantity > 0:
             price = products[choice][1]
